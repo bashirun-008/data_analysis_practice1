@@ -1,5 +1,5 @@
 # Task 4: Email Spam Detection with Machine Learning
-**Track:** Data Science | **Internship:** Oasis Infobyte (OIBSIP)
+
 
 ## Objective
 Build a binary NLP text classification model using TF-IDF vectorization to distinguish spam messages from legitimate (ham) messages.
