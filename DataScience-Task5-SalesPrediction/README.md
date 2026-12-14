@@ -1,5 +1,5 @@
 # Task 5: Sales Prediction Using Python
-**Track:** Data Science | **Internship:** Oasis Infobyte (OIBSIP)
+
 
 ## Objective
 Predict product sales based on advertising expenditure across TV, Radio, and Newspaper channels using regression modeling.
