@@ -1,5 +1,5 @@
 # Task 3: Car Price Prediction with Machine Learning
-**Track:** Data Science | **Internship:** Oasis Infobyte (OIBSIP)
+
 
 ## Objective
 Build and compare regression models to predict used car selling prices based on showroom price, vehicle age, mileage, fuel type, transmission, and brand.
