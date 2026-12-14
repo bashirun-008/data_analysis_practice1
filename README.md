@@ -1,6 +1,6 @@
 
 
-This repository contains the completed Data Science tasks for my **Oasis Infobyte (OIBSIP)** internship. Each folder includes a well-documented Jupyter Notebook (`.ipynb`) with exploratory data analysis, preprocessing, modeling, visualizations, and key findings.
+This repository contains the completed Data Science tasks. Each folder includes a well-documented Jupyter Notebook (`.ipynb`) with exploratory data analysis, preprocessing, modeling, visualizations, and key findings.
 
 ## Completed Tasks
 
