@@ -1,5 +1,5 @@
 # Task 2: Unemployment Analysis with Python
-**Track:** Data Science | **Internship:** Oasis Infobyte (OIBSIP)
+
 
 ## Objective
 Perform exploratory data analysis (EDA) on India's unemployment rate data to uncover regional, state-level, and temporal trends, highlighting the impact of the 2020 COVID-19 lockdown.
