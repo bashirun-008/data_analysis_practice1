@@ -1,5 +1,5 @@
 # Task 1: Iris Flower Classification
-**Track:** Data Science | **Internship:** Oasis Infobyte (OIBSIP)
+
 
 ## Objective
 Train and evaluate supervised classification models to classify Iris flowers into three species (*Setosa*, *Versicolor*, and *Virginica*) based on sepal and petal measurements.
